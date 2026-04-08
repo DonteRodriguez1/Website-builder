@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luminary — Digital Experiences</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ── Navigation ──────────────────────────────────────── -->
+  <nav class="nav" id="nav">
+    <a href="#" class="nav__logo">Luminary</a>
+    <ul class="nav__links">
+      <li><a href="#work">Work</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact" class="btn btn--sm">Let's talk</a></li>
+    </ul>
+    <button class="nav__burger" id="burger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ── Hero ────────────────────────────────────────────── -->
+  <section class="hero" id="hero">
+    <canvas class="hero__canvas" id="particleCanvas"></canvas>
+    <div class="hero__content">
+      <span class="hero__eyebrow reveal">Creative Studio</span>
+      <h1 class="hero__headline reveal">
+        We craft digital<br />
+        <em>experiences</em> that<br />
+        move people.
+      </h1>
+      <p class="hero__sub reveal">
+        Strategy · Design · Development · Motion
+      </p>
+      <div class="hero__cta reveal">
+        <a href="#work" class="btn btn--primary">View our work</a>
+        <a href="#contact" class="btn btn--ghost">Start a project</a>
+      </div>
+    </div>
+    <div class="hero__scroll">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ── Marquee ──────────────────────────────────────────── -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Branding</span><span>·</span>
+      <span>Web Design</span><span>·</span>
+      <span>Motion</span><span>·</span>
+      <span>Development</span><span>·</span>
+      <span>Strategy</span><span>·</span>
+      <span>UX Research</span><span>·</span>
+      <span>Branding</span><span>·</span>
+      <span>Web Design</span><span>·</span>
+      <span>Motion</span><span>·</span>
+      <span>Development</span><span>·</span>
+      <span>Strategy</span><span>·</span>
+      <span>UX Research</span><span>·</span>
+    </div>
+  </div>
+
+  <!-- ── Work ─────────────────────────────────────────────── -->
+  <section class="work section" id="work">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__label">Selected Work</span>
+        <h2 class="section__title">Projects that define us</h2>
+      </div>
+      <div class="work__grid">
+        <article class="card card--large reveal" data-color="#6c63ff">
+          <div class="card__img" style="background: linear-gradient(135deg,#6c63ff 0%,#3ecfcf 100%)">
+            <div class="card__mockup">
+              <div class="mockup-browser">
+                <div class="mockup-browser__bar"><span></span><span></span><span></span></div>
+                <div class="mockup-browser__body"></div>
+              </div>
+            </div>
+          </div>
+          <div class="card__body">
+            <span class="card__tag">Web Design · Development</span>
+            <h3 class="card__title">NovaPulse</h3>
+            <p class="card__desc">A SaaS dashboard that turns complex data into beautiful clarity.</p>
+            <a href="#" class="card__link">View case study →</a>
+          </div>
+        </article>
+
+        <article class="card reveal" data-color="#ff6584">
+          <div class="card__img" style="background: linear-gradient(135deg,#ff6584 0%,#ffb86c 100%)">
+            <div class="card__mockup card__mockup--mobile">
+              <div class="mockup-phone">
+                <div class="mockup-phone__screen"></div>
+              </div>
+            </div>
+          </div>
+          <div class="card__body">
+            <span class="card__tag">Branding · Motion</span>
+            <h3 class="card__title">Velour</h3>
+            <p class="card__desc">Luxury fashion brand identity & campaign.</p>
+            <a href="#" class="card__link">View case study →</a>
+          </div>
+        </article>
+
+        <article class="card reveal" data-color="#43e97b">
+          <div class="card__img" style="background: linear-gradient(135deg,#43e97b 0%,#38f9d7 100%)">
+            <div class="card__mockup">
+              <div class="mockup-tablet">
+                <div class="mockup-tablet__screen"></div>
+              </div>
+            </div>
+          </div>
+          <div class="card__body">
+            <span class="card__tag">Strategy · UX Research</span>
+            <h3 class="card__title">Orbit Health</h3>
+            <p class="card__desc">Patient-first digital platform redesign.</p>
+            <a href="#" class="card__link">View case study →</a>
+          </div>
+        </article>
+
+        <article class="card card--wide reveal" data-color="#f7971e">
+          <div class="card__img" style="background: linear-gradient(135deg,#f7971e 0%,#ffd200 100%)">
+            <div class="card__mockup">
+              <div class="mockup-abstract">
+                <div class="circle c1"></div>
+                <div class="circle c2"></div>
+                <div class="circle c3"></div>
+              </div>
+            </div>
+          </div>
+          <div class="card__body">
+            <span class="card__tag">Motion · Development</span>
+            <h3 class="card__title">Solaris</h3>
+            <p class="card__desc">Award-winning interactive annual report for a renewable energy leader.</p>
+            <a href="#" class="card__link">View case study →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Services ─────────────────────────────────────────── -->
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__label">What we do</span>
+        <h2 class="section__title">End-to-end<br />creative craft</h2>
+      </div>
+      <div class="services__grid">
+        <div class="service reveal">
+          <div class="service__icon">
+            <svg width="32" height="32" fill="none" viewBox="0 0 32 32"><circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="2"/><path d="M10 16h12M16 10v12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="service__title">Brand Strategy</h3>
+          <p class="service__desc">We find the story at the heart of your brand and make it impossible to ignore.</p>
+        </div>
+        <div class="service reveal">
+          <div class="service__icon">
+            <svg width="32" height="32" fill="none" viewBox="0 0 32 32"><rect x="3" y="5" width="26" height="18" rx="2" stroke="currentColor" stroke-width="2"/><path d="M10 27h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="service__title">Web Design</h3>
+          <p class="service__desc">Pixel-perfect interfaces that balance beauty with function across every device.</p>
+        </div>
+        <div class="service reveal">
+          <div class="service__icon">
+            <svg width="32" height="32" fill="none" viewBox="0 0 32 32"><path d="M8 20l5-5 4 4 7-9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect x="3" y="3" width="26" height="26" rx="3" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+          <h3 class="service__title">Motion Design</h3>
+          <p class="service__desc">Animation and video that transforms static content into living, breathing stories.</p>
+        </div>
+        <div class="service reveal">
+          <div class="service__icon">
+            <svg width="32" height="32" fill="none" viewBox="0 0 32 32"><path d="M6 12l4-4 4 4M22 20l4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 8v16M22 8v16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="service__title">Development</h3>
+          <p class="service__desc">Fast, accessible, and scalable code built to last — from MVPs to enterprise platforms.</p>
+        </div>
+        <div class="service reveal">
+          <div class="service__icon">
+            <svg width="32" height="32" fill="none" viewBox="0 0 32 32"><circle cx="16" cy="12" r="5" stroke="currentColor" stroke-width="2"/><path d="M6 28c0-5.523 4.477-10 10-10s10 4.477 10 10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="service__title">UX Research</h3>
+          <p class="service__desc">Deep user insight that replaces assumptions with clarity and drives real decisions.</p>
+        </div>
+        <div class="service reveal">
+          <div class="service__icon">
+            <svg width="32" height="32" fill="none" viewBox="0 0 32 32"><path d="M16 3l3.5 7 7.5 1-5.5 5.3 1.3 7.7L16 21l-6.8 3 1.3-7.7L5 11l7.5-1L16 3z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 class="service__title">Creative Direction</h3>
+          <p class="service__desc">Cohesive vision that unites every touchpoint into a singular, unforgettable experience.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Stats ─────────────────────────────────────────────── -->
+  <section class="stats">
+    <div class="container stats__grid">
+      <div class="stat reveal">
+        <span class="stat__num" data-target="120">0</span><span class="stat__unit">+</span>
+        <p class="stat__label">Projects delivered</p>
+      </div>
+      <div class="stat reveal">
+        <span class="stat__num" data-target="40">0</span><span class="stat__unit">+</span>
+        <p class="stat__label">Global clients</p>
+      </div>
+      <div class="stat reveal">
+        <span class="stat__num" data-target="8">0</span><span class="stat__unit"></span>
+        <p class="stat__label">Years of craft</p>
+      </div>
+      <div class="stat reveal">
+        <span class="stat__num" data-target="24">0</span><span class="stat__unit"></span>
+        <p class="stat__label">Design awards</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── About ─────────────────────────────────────────────── -->
+  <section class="about section" id="about">
+    <div class="container about__inner">
+      <div class="about__visual reveal">
+        <div class="about__img-wrap">
+          <div class="about__img-bg"></div>
+          <div class="about__img-card">
+            <div class="team-grid">
+              <div class="team-dot" style="--c:#6c63ff;--s:56px;--x:10%;--y:15%"></div>
+              <div class="team-dot" style="--c:#ff6584;--s:44px;--x:60%;--y:10%"></div>
+              <div class="team-dot" style="--c:#43e97b;--s:36px;--x:35%;--y:55%"></div>
+              <div class="team-dot" style="--c:#f7971e;--s:48px;--x:75%;--y:60%"></div>
+              <div class="team-dot" style="--c:#3ecfcf;--s:40px;--x:15%;--y:75%"></div>
+              <span class="team-label">12 creatives</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="about__text">
+        <div class="section__header reveal">
+          <span class="section__label">Who we are</span>
+          <h2 class="section__title">Obsessive about<br />craft. Focused on<br />results.</h2>
+        </div>
+        <p class="about__body reveal">We're a tight-knit studio of designers, developers, and strategists who believe the best work happens when creativity and technology share the same room. Founded in 2017, we partner with startups and Fortune 500s alike to build digital products worth loving.</p>
+        <ul class="about__values reveal">
+          <li>
+            <span class="about__values-icon">01</span>
+            <span>Honesty over polish</span>
+          </li>
+          <li>
+            <span class="about__values-icon">02</span>
+            <span>Detail as default</span>
+          </li>
+          <li>
+            <span class="about__values-icon">03</span>
+            <span>Ship, learn, repeat</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Testimonials ──────────────────────────────────────── -->
+  <section class="testimonials section">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__label">Kind words</span>
+        <h2 class="section__title">Clients who trust us</h2>
+      </div>
+      <div class="testimonials__grid">
+        <blockquote class="testimonial reveal">
+          <p>"Luminary didn't just deliver a website — they delivered a brand we're proud of. The process was seamless and the results exceeded every expectation."</p>
+          <footer>
+            <div class="testimonial__avatar" style="background:#6c63ff">A</div>
+            <div>
+              <strong>Aisha Patel</strong>
+              <span>CPO, NovaPulse</span>
+            </div>
+          </footer>
+        </blockquote>
+        <blockquote class="testimonial reveal">
+          <p>"The team's attention to craft is unreal. They asked questions no other agency thought to ask and the final product showed it."</p>
+          <footer>
+            <div class="testimonial__avatar" style="background:#ff6584">M</div>
+            <div>
+              <strong>Marcus Webb</strong>
+              <span>Founder, Velour</span>
+            </div>
+          </footer>
+        </blockquote>
+        <blockquote class="testimonial reveal">
+          <p>"Three months post-launch, conversions are up 68%. The new UX is night and day. Luminary understood our users better than we did."</p>
+          <footer>
+            <div class="testimonial__avatar" style="background:#43e97b">S</div>
+            <div>
+              <strong>Sara Kim</strong>
+              <span>Head of Product, Orbit Health</span>
+            </div>
+          </footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Contact ───────────────────────────────────────────── -->
+  <section class="contact section" id="contact">
+    <div class="container contact__inner">
+      <div class="contact__text reveal">
+        <span class="section__label">Get in touch</span>
+        <h2 class="contact__title">Got a project<br />in mind?</h2>
+        <p>We'd love to hear about it. Drop us a message and we'll get back within 24 hours.</p>
+        <div class="contact__details">
+          <a href="mailto:hello@luminary.studio">hello@luminary.studio</a>
+          <a href="tel:+15550001234">+1 (555) 000-1234</a>
+        </div>
+      </div>
+      <form class="contact__form reveal" id="contactForm">
+        <div class="form__row">
+          <div class="form__group">
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Jane Smith" required />
+          </div>
+          <div class="form__group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="jane@company.com" required />
+          </div>
+        </div>
+        <div class="form__group">
+          <label for="subject">What are you looking for?</label>
+          <select id="subject">
+            <option value="">Select a service…</option>
+            <option>Brand Strategy</option>
+            <option>Web Design</option>
+            <option>Development</option>
+            <option>Motion Design</option>
+            <option>Full project</option>
+          </select>
+        </div>
+        <div class="form__group">
+          <label for="message">Message</label>
+          <textarea id="message" rows="5" placeholder="Tell us about your project…" required></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full">Send message →</button>
+        <p class="form__success" id="formSuccess">Message sent! We'll be in touch soon.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ── Footer ────────────────────────────────────────────── -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#" class="nav__logo">Luminary</a>
+        <p>Making the digital world more beautiful, one pixel at a time.</p>
+      </div>
+      <div class="footer__links">
+        <div>
+          <h4>Studio</h4>
+          <ul>
+            <li><a href="#work">Work</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">About</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="#">Twitter</a></li>
+            <li><a href="#">Dribbble</a></li>
+            <li><a href="#">LinkedIn</a></li>
+            <li><a href="#">Instagram</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom container">
+      <span>© 2026 Luminary Studio. All rights reserved.</span>
+      <span>Designed with obsession.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
